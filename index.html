@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A detailed blog about the Self-Learning Notification Orchestrator for SpeakX and how to host your own project on GitHub Pages.">
+    <title>SpeakX Orchestrator Project Blog & GitHub Pages Tutorial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-glow"></div>
+    <div class="bg-glow-2"></div>
+
+    <div class="container">
+        <header>
+            <h1>SpeakX: <span class="gradient-text">Self-Learning Notification Orchestrator</span></h1>
+            <p>A deep dive into building an intelligent, domain-agnostic communication orchestrator that learns WHO to talk to, WHAT to say, and WHEN to say it.</p>
+        </header>
+
+        <main>
+            <!-- Section 1: Introduction & What I Did -->
+            <section class="glass-card">
+                <h2>What is the SpeakX Orchestrator?</h2>
+                <p><strong>SpeakX</strong> is an AI-powered English speaking and communication learning app that helps users transform from "I understand English but can't speak" to confident English speakers. To drive daily engagement and habit formation, we needed an intelligent system—not just simple push notifications.</p>
+                
+                <p>To solve this, I built a <span class="highlight">Self-Learning Notification Orchestrator</span>. It replaces static rules with a dynamic, data-driven pipeline. By combining user behavioral data, Octalysis-driven gamification hooks, and AI-powered bilingual template generation, the system actively learns from experiment results to maximize metrics like Trial Monthly conversion and W1 Retention.</p>
+                
+                <h3>Key Achievements</h3>
+                <ul>
+                    <li><strong>MECE Segmentation Engine:</strong> Generates 6-12 mutually exclusive segments with propensity scores (gamification, AI tutor, leaderboard, social) and churn risk signals.</li>
+                    <li><strong>Intelligent Communication & Timing:</strong> Defines optimal communication themes using the 8 Core Drives of Octalysis and optimizes frequency based on user activeness across 6 standard time windows.</li>
+                    <li><strong>Automated Self-Learning:</strong> Ingests performance data (CTR, Engagement) to automatically suppress BAD templates (&lt; 5% CTR) and promote GOOD ones (&gt; 15% CTR), generating measurable improvements in a documented Delta Report.</li>
+                </ul>
+            </section>
+
+            <!-- Section 2: Architecture & Theory -->
+            <section class="glass-card">
+                <h2>The Architecture & Execution Phases</h2>
+                <p>Building this orchestrator involved a rigorous, 3-phase technical implementation blending data intelligence and generative execution.</p>
+
+                <h3>1. System Architecture & Intelligence Design</h3>
+                <p>First, the system ingests the company Knowledge Bank (KB) to automatically infer the North Star metric and extract feature-goal mappings. Then, it processes behavioral CSV data (handling missing data and validating schema) to create detailed user profiles. Finally, the <span class="highlight">MECE Segmentation Engine</span> clusters users and builds day-on-day goal progressions for different lifecycle stages (Trial, Paid, Churned, Inactive).</p>
+
+                <h3>2. Communication & Timing Intelligence</h3>
+                <p>To communicate effectively, I built a <strong>Theme Engine</strong> that maps relevant themes to each segment using Octalysis hooks (e.g., Epic Meaning, Loss Avoidance). A <strong>Template Generator</strong> then crafts exactly 5 bilingual (Hindi + English) templates per combination. The <strong>Timing Optimizer</strong> schedules 3-9 notifications per day across predefined time windows, strictly governed by guardrails (e.g., reducing frequency if uninstall rate &gt; 2%).</p>
+
+                <h3>3. Execution & Self-Learning</h3>
+                <p>At execution time, a <strong>Schedule Generator</strong> outputs user-wise notification schedules. When experiment results are loaded, the <strong>Learning Engine</strong> kicks in. It classifies templates based on performance thresholds, suppresses underperformers, and generates an improved Iteration 1 output. Every change is logged in a <span class="highlight">Delta Reporter</span> with causal reasoning.</p>
+            </section>
+
+            <!-- Section 3: GitHub Pages Tutorial -->
+            <section class="glass-card" id="tutorial">
+                <h2>Bonus: Hosting This Project on GitHub Pages</h2>
+                <p>If you're wondering how to host a project portfolio or a blog just like this one, it's easier than you think! I noticed URLs like <code>toshit3q34.github.io/Selftape-AI</code> which strongly suggests a GitHub Pages site.</p>
+                <p>The standard pattern for these sites is: <br><code>https://&lt;github-username&gt;.github.io/&lt;repository-name&gt;/</code></p>
+                
+                <h3>How to make one yourself</h3>
+                <ol>
+                    <li>
+                        <strong>Create a GitHub repository</strong>
+                        <p>For example, name it <code>my-portfolio</code>.</p>
+                    </li>
+                    <li>
+                        <strong>Add your website files</strong>
+                        <p>At minimum, create an <code>index.html</code> file:</p>
+                        <pre><code>&lt;!-- index.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                        <p>Push these files to your GitHub repository.</p>
+                    </li>
+                    <li>
+                        <strong>Enable GitHub Pages</strong>
+                        <p>In your repository, go to: <strong>Settings &rarr; Pages</strong>.</p>
+                        <p>Under Build and deployment, set:</p>
+                        <ul>
+                            <li><strong>Source:</strong> Deploy from a branch</li>
+                            <li><strong>Branch:</strong> main</li>
+                            <li><strong>Folder:</strong> /(root)</li>
+                        </ul>
+                        <p>Hit Save.</p>
+                    </li>
+                    <li>
+                        <strong>Wait a minute or two</strong>
+                        <p>GitHub will publish the site automatically. Your website will appear at: <br><code>https://yourusername.github.io/my-portfolio/</code> for a project repository.</p>
+                    </li>
+                </ol>
+
+                <h3>Want a Root URL?</h3>
+                <p>Instead of <code>yourusername.github.io/my-portfolio</code>, if you want your site directly at the root, create a repository named exactly: <code>yourusername.github.io</code>.</p>
+                <p>Then your site becomes <code>https://yourusername.github.io</code> with no repository name in the URL.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Made for the SpeakX Self-Learning Orchestrator Project</p>
+        </footer>
+    </div>
+</body>
+</html>
